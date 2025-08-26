@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Accessibility checklist">
+	<rect width="1200" height="600" fill="#0d1426"/>
+	<rect x="120" y="120" rx="24" width="960" height="360" fill="#101a32" stroke="#243052"/>
+	<g>
+		<rect x="160" y="160" rx="10" width="880" height="56" fill="#0f1a34" stroke="#243052"/>
+		<circle cx="192" cy="188" r="12" fill="#10b981"/>
+		<rect x="220" y="176" rx="8" width="320" height="24" fill="#1a2544"/>
+	</g>
+	<g>
+		<rect x="160" y="240" rx="10" width="880" height="56" fill="#0f1a34" stroke="#243052"/>
+		<circle cx="192" cy="268" r="12" fill="#7c93ff"/>
+		<rect x="220" y="256" rx="8" width="440" height="24" fill="#1a2544"/>
+	</g>
+	<g>
+		<rect x="160" y="320" rx="10" width="880" height="56" fill="#0f1a34" stroke="#243052"/>
+		<circle cx="192" cy="348" r="12" fill="#ef4444"/>
+		<rect x="220" y="336" rx="8" width="380" height="24" fill="#1a2544"/>
+	</g>
+</svg>

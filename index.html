@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Portfolio</title>
+	<meta name="description" content="Bilal — Frontend Engineer crafting accessible, performant web experiences. Portfolio, projects, and contact." />
+	<meta name="theme-color" content="#0f172a" />
+	<meta property="og:title" content="Muhammad Bilal • Portfolio" />
+	<meta property="og:description" content="Frontend Engineer crafting accessible, performant web experiences." />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://example.com" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230f172a'/%3E%3Ctext x='50' y='58' font-size='48' text-anchor='middle' fill='white' font-family='Segoe UI, Roboto, Helvetica, Arial, sans-serif'%3EJ%3C/text%3E%3C/svg%3E" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header" id="top">
+		<div class="container header-inner">
+			<a class="brand" href="#top" aria-label="Homepage">
+				<span class="brand-logo" aria-hidden="true">MBH</span>
+				<span class="brand-text">MBILO</span>
+			</a>
+			<nav class="site-nav" aria-label="Primary">
+				<button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" id="navToggle" title="Open menu">
+					<span class="nav-toggle-bar"></span>
+					<span class="sr-only">Menu</span>
+				</button>
+				<ul id="nav-menu" class="nav-menu">
+					<li><a href="#about">About</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#experience">Experience</a></li>
+					<li><a href="#contact">Contact</a></li>
+					<li class="divider" aria-hidden="true"></li>
+					<li><a class="btn btn--ghost" href="#" download rel="noopener">Resume</a></li>
+					<li>
+						<button id="themeToggle" class="btn btn--icon" title="Toggle theme" aria-label="Toggle theme">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+						</button>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<section class="section hero" id="hero">
+			<div class="container grid-2">
+				<div class="hero-copy">
+					<p class="eyebrow">Hello, I'm</p>
+					<h1>Muhammad Bilal</h1>
+					<p class="subtitle">Frontend Engineer focused on building accessible, performant, and delightful web products.</p>
+					<div class="actions">
+						<a class="btn" href="#projects">View Projects</a>
+						<a class="btn btn--ghost" href="#contact">Get in Touch</a>
+					</div>
+				</div>
+				<div class="hero-art" aria-hidden="true">
+					<div class="orb orb--one"></div>
+					<div class="orb orb--two"></div>
+					<div class="orb orb--three"></div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="about">
+			<div class="container cols-2">
+				<div>
+					<h2>About</h2>
+					<p>I craft user interfaces that balance aesthetics with performance. I love thoughtful UX, robust design systems, and clean code. I work across the stack but specialize in modern frontend architectures.</p>
+					<p>Currently seeking opportunities to build impactful products with a collaborative team.</p>
+				</div>
+				<div class="highlights">
+					<div class="card">
+						<h3>Focus Areas</h3>
+						<ul>
+							<li>Design systems and component libraries</li>
+							<li>Performance and accessibility</li>
+							<li>Frontend architecture</li>
+						</ul>
+					</div>
+					<div class="card">
+						<h3>Toolbox</h3>
+						<ul class="tags">
+							<li>HTML</li>
+							<li>CSS</li>
+							<li>JavaScript</li>
+							<li>TypeScript</li>
+							<li>React</li>
+							<li>Node</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section alt" id="skills">
+			<div class="container">
+				<h2>Skills</h2>
+				<ul class="skills">
+					<li><span>Semantic HTML</span><span class="meter" aria-hidden="true"><span style="width:95%"></span></span></li>
+					<li><span>CSS (Layouts, Animations)</span><span class="meter" aria-hidden="true"><span style="width:92%"></span></span></li>
+					<li><span>JavaScript (ESNext)</span><span class="meter" aria-hidden="true"><span style="width:90%"></span></span></li>
+					<li><span>Accessibility (a11y)</span><span class="meter" aria-hidden="true"><span style="width:88%"></span></span></li>
+					<li><span>Performance</span><span class="meter" aria-hidden="true"><span style="width:86%"></span></span></li>
+				</ul>
+			</div>
+		</section>
+
+		<section class="section" id="projects">
+			<div class="container">
+				<h2>Projects</h2>
+				<div class="projects-grid">
+					<article class="project-card">
+						<div class="project-media">
+							<img src="project-design-system.svg" alt="Preview of Design System Starter components and theming" loading="lazy" />
+						</div>
+						<div class="project-body">
+							<h3>Design System Starter</h3>
+							<p>Composable components, theming, and tokens to accelerate product teams.</p>
+							<div class="project-actions">
+								<a class="btn btn--sm" href="#">Live</a>
+								<a class="btn btn--sm btn--ghost" href="#">Code</a>
+							</div>
+						</div>
+					</article>
+					<article class="project-card">
+						<div class="project-media">
+							<img src="project-performance.svg" alt="Preview graphs from Performance Playground optimizations" loading="lazy" />
+						</div>
+						<div class="project-body">
+							<h3>Performance Playground</h3>
+							<p>Real-world experiments to squeeze every millisecond from the critical path.</p>
+							<div class="project-actions">
+								<a class="btn btn--sm" href="#">Live</a>
+								<a class="btn btn--sm btn--ghost" href="#">Code</a>
+							</div>
+						</div>
+					</article>
+					<article class="project-card">
+						<div class="project-media">
+							<img src="project-a11y.svg" alt="Preview checklist from Accessibility Audit Kit" loading="lazy" />
+						</div>
+						<div class="project-body">
+							<h3>Accessibility Audit Kit</h3>
+							<p>Automations and checklists to catch common a11y issues early in CI.</p>
+							<div class="project-actions">
+								<a class="btn btn--sm" href="#">Live</a>
+								<a class="btn btn--sm btn--ghost" href="#">Code</a>
+							</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="section alt" id="experience">
+			<div class="container">
+				<h2>Experience</h2>
+				<ol class="timeline">
+					<li>
+						<div class="tl-point" aria-hidden="true"></div>
+						<div class="tl-content">
+							<h3>Senior Frontend Engineer • Acme Corp</h3>
+							<p class="muted">2022 — Present</p>
+							<p>Led the revamp of the design system adopted across 6 products; improved Core Web Vitals to green across the board.</p>
+						</div>
+					</li>
+					<li>
+						<div class="tl-point" aria-hidden="true"></div>
+						<div class="tl-content">
+							<h3>Frontend Engineer • Beta Labs</h3>
+							<p class="muted">2019 — 2022</p>
+							<p>Built complex data visualizations and improved accessibility compliance to WCAG 2.1 AA.</p>
+						</div>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<section class="section" id="contact">
+			<div class="container cols-2 cols-1-sm">
+				<div>
+					<h2>Contact</h2>
+					<p>Have a question or want to collaborate? Drop a message and I'll get back soon.</p>
+					<ul class="contact-list">
+						<li><a href="mailto:mohammadbilalhassan67@gmail.com">mohammadbilalhassan67@gmail.com</a></li>
+						<li><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+						<li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+					</ul>
+				</div>
+				<form id="contactForm" class="card" novalidate>
+					<div class="form-field">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" autocomplete="name" required />
+						<span class="error" id="nameError" role="alert"></span>
+					</div>
+					<div class="form-field">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" autocomplete="email" required />
+						<span class="error" id="emailError" role="alert"></span>
+					</div>
+					<div class="form-field">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="5" required></textarea>
+						<span class="error" id="messageError" role="alert"></span>
+					</div>
+					<div class="form-actions">
+						<button type="submit" class="btn">Send</button>
+						<p class="muted" id="formStatus" role="status" aria-live="polite"></p>
+					</div>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<p>© <span id="year"></span> All rights reserved.</p>
+			<a class="to-top" href="#top">Back to top ↑</a>
+		</div>
+	</footer>
+
+	<noscript>
+		<p class="noscript">This site works best with JavaScript enabled (for theme toggle and animations). Content is still fully accessible without it.</p>
+	</noscript>
+	<script src="script.js" defer></script>
+</body>
+</html>
